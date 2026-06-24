@@ -1,0 +1,16 @@
+[package]
+name = "azu-sudo-shim"
+categories.workspace = true
+description = "Drop-in `sudo` shim using Azu"
+edition.workspace = true
+keywords.workspace = true
+license.workspace = true
+readme = "README.md" # only relative to package root when in [package]
+repository.workspace = true
+version.workspace = true
+
+[dependencies]
+azu.workspace = true
+
+[lints]
+workspace = true

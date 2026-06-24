@@ -1,0 +1,16 @@
+[package]
+name = "azunyan"
+categories = ["command-line-utilities", "games"]
+description = "pwints azunyan fanawt in youw tewminaw"
+edition.workspace = true
+keywords = ["joke", "random", "k-on", "moe", "anime", "kawaii", "ascii-art", "cli"]
+license.workspace = true
+publish = false
+readme = "README.md" # only relative to package root when in [package]
+repository.workspace = true
+version.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true
